@@ -1,0 +1,15 @@
+Uso Git:
+
+git config --global user.name "Your Name"
+git config --global user.email "youremail@domain.com"
+
+git add Laboratorio...
+git commit -m "msj"
+git push origin master
+
+
+Fuentes:
+
+http://elblogdeliher.com/como-moverse-por-los-directorios-en-la-terminal-de-ubuntu/
+
+https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04
