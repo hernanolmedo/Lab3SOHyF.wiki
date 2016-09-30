@@ -1,11 +1,15 @@
 Uso Git:
 
 git config --global user.name "Your Name"
+
 git config --global user.email "youremail@domain.com"
 
 git add Laboratorio...
+
 git commit -m "msj"
+
 git push origin master
+
 
 
 Fuentes:
